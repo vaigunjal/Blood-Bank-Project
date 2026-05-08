@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Donor Management</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f5f5f5;
+      margin: 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #c0392b;
+      margin-top: 20px;
+    }
+
+    /* MAIN LAYOUT */
+    .container {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    /* LEFT SIDE */
+    .left {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    /* TITLE BOX */
+    .title-box {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ddd;
+      margin-bottom: 15px;
+    }
+
+    .title-box h3 {
+      color: #c0392b;
+      margin: 0;
+    }
+
+    .title-box p {
+      font-size: 14px;
+      color: #666;
+      margin-top: 5px;
+    }
+
+    /* FORM BOX */
+    .form-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #c0392b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #a93226;
+    }
+
+    /* RIGHT SIDE */
+    .right {
+      flex: 2;
+      min-width: 320px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 0 10px #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th {
+      background: #c0392b;
+      color: white;
+      padding: 10px;
+    }
+
+    td {
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+
+  </style>
+</head>
+
+<body>
+
+
+<div class="container">
+
+  <!-- LEFT SIDE -->
+  <div class="left">
+
+    <div class="title-box">
+      <h3>Add Donors</h3>
+      <p>Add new donors and manage donor list</p>
+    </div>
+
+    <div class="form-box">
+      <input placeholder="Enter Name">
+      <input placeholder="Blood Group">
+      <input placeholder="City">
+      <input placeholder="Phone">
+      <button>Add Donor</button>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right">
+
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Blood Group</th>
+        <th>City</th>
+        <th>Phone</th>
+      </tr>
+
+      <tr>
+        <td>Rahul</td>
+        <td>O+</td>
+        <td>Pune</td>
+        <td>9876543210</td>
+      </tr>
+
+      <tr>
+        <td>Priya</td>
+        <td>A+</td>
+        <td>Mumbai</td>
+        <td>9123456780</td>
+      </tr>
+
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>
